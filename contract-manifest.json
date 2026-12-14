@@ -1,0 +1,14 @@
+{
+  "source": "Stumble_Guys_Offline_Opti_V1.1.apk",
+  "apkSha256": "930151ad44f1ae4372271b06fbe27ccc54cbbee82e809d0aa574461582c40cff",
+  "backboneEndpointObserved": "https://backbone-client-api.azurewebsites.net",
+  "legacyBackendHostsObserved": ["kitkabackend.eastus.cloudapp.azure.com", "kitka-analytics.eastus.cloudapp.azure.com"],
+  "httpMethods": ["Ping", "Login", "Connect", "RefreshAccessToken", "UserGet", "UserChangeNick", "UserReport", "NotificationGetActive", "NotificationDismiss", "TournamentGetList", "TournamentGetData", "TournamentGetScore", "TournamentGetMatches", "TournamentMatchGetGameSessions", "TournamentSignup", "TournamentProcessInvite", "TournamentPartyCreateInvite", "TournamentPartyAcceptInvite", "TournamentPartyCreateCode", "TournamentPartyJoinByCode", "TournamentPartyRemoveUser", "GameSessionCreate", "GameSessionSetResult", "GameSessionReplayUserSubmit", "GameSessionReplayGetMetadata", "GameSessionReplayGetData", "StatsGetUserSeasonProfile"],
+  "classesObserved": ["BackboneClient", "BackboneHttpClient", "BackboneClientData", "PusherManager", "TournamentData", "TournamentMatch", "TournamentHub", "TournamentMatchHandler", "MultiplayerRoomManager"],
+  "realtimeObserved": ["PhotonRealtime", "PhotonServerSettings", "PhotonNickname", "PhotonNicknamePlusGuid", "LiteNetLib"],
+  "fixedAccountId": {"strategy": "immutable server-generated id", "exposedBy": ["/v1/accounts/me", "/v1/accounts/:id", "login response"]},
+  "discord": {"commands": ["set nick", "/setnick", "/addgemas", "/ban", "/unban", "/add-torneio", "/add-torneio-classico"]},
+  "implementationVersion": "0.37.0",
+  "transport": {"http": true, "websocketAdapter": true, "photonQuantumWire": false},
+  "notImplemented": ["Photon/Quantum proprietary wire protocol", "real Google/Apple/Facebook token verification", "authoritative physics simulation"]
+}

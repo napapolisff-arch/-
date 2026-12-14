@@ -1,0 +1,4 @@
+{$DOMAIN} {
+    reverse_proxy backend:3000
+    encode gzip
+}

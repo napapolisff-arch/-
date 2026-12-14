@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: stumble0-37-backend
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ENABLE_LOCAL_AUTH
+        value: "true"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATABASE_FILE
+        value: ./data/stumble-037.db
+      - key: CORS_ORIGIN
+        sync: false
+      - key: BACKEND_VERSION
+        value: "0.37.0"
+      - key: ASSETS_VERSION
+        value: "apk-stumble-guys-offline-opti-v1.1"
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: DISCORD_CLIENT_ID
+        sync: false
+      - key: DISCORD_GUILD_ID
+        sync: false
+      - key: DISCORD_ADMIN_ROLE_ID
+        sync: false
+      - key: DISCORD_SET_NICK_ROLE_ID
+        sync: false
+      - key: ADMIN_ACCOUNT_IDS
+        sync: false
